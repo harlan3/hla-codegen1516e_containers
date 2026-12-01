@@ -285,7 +285,8 @@ public class CodeGeneratorJava {
 			String nodeSplit[] = nodeText.split(" ");
 			String dataFieldName = "";
 			if (nodeSplit.length > 1) {
-				dataFieldName = pathBuilderUtilities.convertToCamelCase(nodeSplit[1]);
+				//dataFieldName = pathBuilderUtilities.convertToCamelCase(nodeSplit[1]);
+				dataFieldName = nodeSplit[1];
 			} else {
 				int x = 0;
 				x++;
